@@ -12,7 +12,7 @@ To evaluate MedCLIP’s ability to match medical text and images without additio
 ## 🏗️ Methodology
 - **Model:** MedCLIP with Swin Transformer (vision encoder) and BioClinicalBERT (text encoder).  
 - **Approach:** Contrastive zero-shot retrieval on X-ray images using text prompts describing radiological findings.  
-- **Data:** Chest X-ray examples from the FACET dataset and public X-ray sources.  
+- **Data:** Chest X-ray examples from the public chest-xrays-indiana-university dataset 
 - **Analysis:** Compare retrieval performance and similarity behavior between frontal and lateral projections.
 
 ---
